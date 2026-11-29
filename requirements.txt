@@ -5,3 +5,4 @@ ipykernel
 kagglehub
 matplotlib
 scikit-learn
+xbgoost
